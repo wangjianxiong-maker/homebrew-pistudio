@@ -7,7 +7,12 @@ cask "pistudio" do
   desc "Local web workspace for the pi coding agent"
   homepage "https://github.com/wangjianxiong-maker/pistudio"
 
+  depends_on macos: ">= :monterey"
   depends_on arch: :arm64
+
+  livecheck do
+    skip "Updated by the PiStudio release workflow"
+  end
 
   app "PiStudio.app"
 end
