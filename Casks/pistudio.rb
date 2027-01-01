@@ -1,6 +1,6 @@
 cask "pistudio" do
-  version "0.1.24"
-  sha256 "77d2d0a1dc4941bba0b56294b1ad478fd576c2ae5f4e323b999c686727bc7f48"
+  version "0.1.26"
+  sha256 "c21fdaa410cde0e40b63b50b17f5677ee517dc542ecc422727392e40a7b06e88"
 
   url "https://github.com/wangjianxiong-maker/pistudio/releases/download/v#{version}/PiStudio_#{version}_aarch64.dmg"
   name "PiStudio"
